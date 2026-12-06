@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delavalom Stack cards</title>
+<link rel="stylesheet" href="labs.css">
+<style>
+  /* Open this file to see every card; render.sh shows one at a time with ?card=<id>. Numbers: NUMBERS.md */
+  body { background: #0e0d0e; padding: 40px; display: flex; flex-direction: column; gap: 32px; align-items: flex-start; }
+  body.solo { background: transparent; padding: 0; gap: 0; }
+  body.solo .card:not(.on) { display: none; }
+  .card { flex: none; }
+  h1 em, h2 em { font-style: normal; color: var(--paper); }
+
+  /* ---- banner 1280x640: README top and the GitHub social preview ---- */
+  #banner { width: 1280px; height: 640px; }
+  #banner .in { position: absolute; left: 80px; top: 84px; }
+  #banner .over { font-size: 24px; color: var(--paper); }
+  #banner h1 { font-size: 74px; margin-top: 30px; }
+  #banner .d { font-size: 26px; margin-top: 26px; }
+  #banner .pill { height: 56px; padding: 0 30px; font-size: 21px; margin-top: 36px; }
+  #banner .tags { position: absolute; left: 80px; bottom: 56px; font-size: 19px; display: flex; gap: 14px; }
+  #banner .tcard { position: absolute; right: 80px; top: 110px; width: 290px; height: 400px; }
+  #banner .tcard .n { position: absolute; left: 28px; top: 26px; font-size: 250px; }
+  #banner .tcard .rule { position: absolute; left: 30px; right: 74px; bottom: 82px; }
+  #banner .tcard .lbl { position: absolute; left: 30px; bottom: 40px; font-size: 15px; color: rgba(250,253,253,.75); }
+  #banner .spine { right: 0; width: 44px; font-size: 14px; padding: 20px 0; letter-spacing: .06em; }
+
+  /* ---- stat cards 900x260 ---- */
+  .stat { width: 900px; height: 260px; }
+  .stat .n { position: absolute; left: 40px; width: 210px; text-align: center; top: 34px; font-size: 200px; }
+  .stat .in { position: absolute; left: 290px; top: 52px; max-width: 470px; }
+  .stat .t-over { font-size: 14px; color: var(--paper); }
+  .stat h2 { font-size: 40px; margin-top: 14px; }
+  .stat .d { font-size: 19px; margin-top: 14px; }
+
+  /* ---- portrait 1080x1350 ---- */
+  #portrait { width: 1080px; height: 1350px; }
+  #portrait .in { position: absolute; left: 88px; top: 100px; right: 88px; }
+  #portrait .over { font-size: 30px; color: var(--paper); }
+  #portrait h1 { font-size: 88px; margin-top: 32px; }
+  #portrait .list { position: absolute; left: 88px; right: 88px; top: 470px; display: grid; gap: 40px; }
+  #portrait .row { display: grid; grid-template-columns: 150px 1fr; align-items: center; column-gap: 36px; }
+  #portrait .row .t-tall { font-size: 140px; text-align: center; }
+  #portrait .row .ti { font-size: 40px; }
+  #portrait .row .su { font-size: 25px; margin-top: 8px; }
+  #portrait .pill { position: absolute; left: 88px; bottom: 96px; height: 66px; padding: 0 34px; font-size: 25px; }
+</style>
+</head>
+<body>
+
+<!-- BANNER -->
+<section class="card stage tint-lav" id="banner">
+  <div class="in">
+    <div class="over t-head">Delavalom Stack</div>
+    <h1 class="t-display"><em>39</em> skills<br>for Claude Code.</h1>
+    <p class="d t-body sub">Copy them all in with <b>one</b> command.</p>
+    <span class="pill pill--primary">Get all 39 skills</span>
+  </div>
+  <div class="tags t-body sub"><span><b>16</b> coding rules</span><span>·</span><span><b>9</b> ways to check work</span><span>·</span><span><b>3</b> writing helps</span><span>·</span><span>free to use</span></div>
+  <div class="tcard">
+    <div class="n t-tall">39</div>
+    <div class="rule"></div>
+    <div class="lbl t-over">Skills · one folder</div>
+    <div class="spine"><span>DELAVALOM STACK</span><span>39</span></div>
+  </div>
+</section>
+
+<!-- STAT: rules -->
+<section class="card stage tint-lav stat" id="s-rules">
+  <div class="n t-tall">16</div>
+  <div class="in">
+    <div class="t-over">Delavalom Stack</div>
+    <h2 class="t-head">rules for <em>good code.</em></h2>
+    <p class="d t-body sub">Small, clear rules Claude can follow, like “fix the cause, not the sign.”</p>
+  </div>
+</section>
+
+<!-- STAT: checks -->
+<section class="card stage tint-salmon stat" id="s-checks">
+  <div class="n t-tall">9</div>
+  <div class="in">
+    <div class="t-over">Delavalom Stack</div>
+    <h2 class="t-head">ways to <em>check the work.</em></h2>
+    <p class="d t-body sub">Claude has to show it works before it says done.</p>
+  </div>
+</section>
+
+<!-- STAT: one command -->
+<section class="card stage tint-lime stat" id="s-one">
+  <div class="n t-tall">1</div>
+  <div class="in">
+    <div class="t-over">Delavalom Stack</div>
+    <h2 class="t-head">command <em>to install.</em></h2>
+    <p class="d t-body sub">It copies all <b>39</b> skills into the Claude folder on your computer.</p>
+  </div>
+</section>
+
+<!-- PORTRAIT -->
+<section class="card stage tint-lav" id="portrait">
+  <div class="in">
+    <div class="over t-head">Delavalom Stack</div>
+    <h1 class="t-display">Teach Claude<br><em>how we work.</em></h1>
+  </div>
+  <div class="list">
+    <div class="row"><div class="t-tall">39</div><div><div class="ti t-head">skills in one folder</div><div class="su t-body sub">Copy them all in with <b>one</b> command.</div></div></div>
+    <div class="row"><div class="t-tall">16</div><div><div class="ti t-head">rules for good code</div><div class="su t-body sub">Fix the cause. Delete before you add.</div></div></div>
+    <div class="row"><div class="t-tall">9</div><div><div class="ti t-head">ways to check work</div><div class="su t-body sub">Nothing is done until you see it work.</div></div></div>
+    <div class="row"><div class="t-tall">3</div><div><div class="ti t-head">writing helps</div><div class="su t-body sub">Plain words, no filler.</div></div></div>
+  </div>
+  <span class="pill pill--primary">github.com/delavalom/delavalom-stack</span>
+</section>
+
+<script src="lava.js"></script>
+<script>
+  const q = new URLSearchParams(location.search).get("card");
+  if (q) { document.body.classList.add("solo"); document.getElementById(q).classList.add("on"); }
+  const $ = id => document.getElementById(id);
+  // One lava pattern per card, at the edges; `avoid` keeps it out from behind text.
+  document.fonts.ready.then(() => {
+    const m = (id, ...a) => { if (!q || q === id) LAVA.mount($(id), ...a); };
+    m("banner", "drops", { seed: 4, avoid: [".in", ".tags", ".tcard"] });
+    m("s-rules", "ribbon", { seed: 7, avoid: [".n", ".in"] });
+    m("s-checks", "marble", { seed: 3, focus: { x: 1.0, y: 0.55, r: 0.26 }, avoid: [".n", ".in"] });
+    m("s-one", "peek", { seed: 7, avoid: [".n", ".in"] });
+    m("portrait", "marble", { seed: 11, focus: { x: 1.0, y: 1.0, r: 0.3 }, avoid: [".in", ".list", ".pill"] });
+    document.body.dataset.ready = "1";
+  });
+</script>
+</body>
+</html>

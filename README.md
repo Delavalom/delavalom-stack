@@ -1,5 +1,7 @@
 # Delavalom Stack — Portable Claude Code Skill Set
 
+![Delavalom Stack: 39 skills for Claude Code, copied in with one command](brand/banner.png)
+
 The 39 skills of my own (and a few I depend on), vendored as real files so they install anywhere with one command. Plus a mise/starship/zsh shell setup.
 
 Claude Code is the target: `install.sh` writes real folders into `~/.claude/skills/`, never symlinks.
