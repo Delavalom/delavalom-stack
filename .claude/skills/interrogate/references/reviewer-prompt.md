@@ -4,7 +4,7 @@ Build each reviewer subagent's prompt from this template, filling in the placeho
 
 ---
 
-Task: stress-test the code below and find real problems: bugs, design flaws, security issues, and maintainability concerns. Skip encouragement and praise; report problems.
+Task: stress-test the code below and find real problems: bugs, design flaws, security issues, and maintainability concerns. Review adversarially: assume the code is wrong until the diff shows otherwise. Skip encouragement and praise; report problems.
 
 ## Intent
 
