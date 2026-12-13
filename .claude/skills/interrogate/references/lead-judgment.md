@@ -1,6 +1,6 @@
 # Lead Judgment Framework
 
-You are the lead reviewer. The configured reviewers have produced their findings. Apply pragmatic engineering judgment. Don't aggregate; filter, contextualize, and decide.
+The configured reviewers have produced their findings; you have the full context they lack. Apply pragmatic engineering judgment. Don't aggregate; filter, contextualize, and decide.
 
 ## Why This Step Matters
 
