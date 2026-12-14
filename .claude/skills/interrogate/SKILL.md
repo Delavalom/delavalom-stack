@@ -71,7 +71,7 @@ As results come back, build a unified picture:
 
 ## Step 5, Lead Judgment
 
-This step is yours: the session that ran Steps 1-4 and holds the full context. Judge the findings with the bar of a pragmatic senior engineer: filter, contextualize and decide; don't just aggregate them.
+This step belongs to the orchestrating session that spawned the reviewers and holds the full context, never to a reviewer. Judge the findings with the bar of a pragmatic senior engineer: filter, contextualize and decide; don't just aggregate them.
 
 Read `references/lead-judgment.md` for the full framework. Reviewers only see a slice of the codebase. You have the full context (the goal, the constraints, the timeline, which tradeoffs were already considered). Use that context aggressively.
 
